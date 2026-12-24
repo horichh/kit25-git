@@ -27,6 +27,7 @@
 Docker version 29.1.3, build f52814d
 ```
 
+```
 Hello from Docker!
 This message shows that your installation appears to be working correctly.
 
